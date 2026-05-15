@@ -1,0 +1,2 @@
+1.0.0
+- Initial release. Build a Heavi-Watt / Heavi-Watt Conductive / Radbolt Joint Plate directly on top of an existing joint plate; the replacement is queued as a normal construction task. Suppresses the spurious "Invalid Port Overlap" status that would otherwise appear on the existing plate while the replacement is pending.

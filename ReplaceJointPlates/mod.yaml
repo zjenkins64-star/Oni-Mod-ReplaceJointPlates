@@ -1,0 +1,3 @@
+title: Replace Joint Plates
+description: Build a joint plate directly over an existing one. The replacement is queued as a normal construction task — no need to manually deconstruct first, matching stock tile behavior.
+staticID: ReplaceJointPlates
